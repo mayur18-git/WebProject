@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Single Image Slider</title>
+</head>
+<l
+<body>
+
+  <h2>Clothing Showcase</h2>
+
+  <div style="display: flex; align-items: center;">
+    <button onclick="moveLeft()">←</button>
+
+    <div id="slider" style="width: 300px; overflow: hidden; margin: 0 10px;">
+      <div id="slide-track" style="display: flex; transition: transform 0.3s ease;">
+        <img src="11.jpg" width="300" height="200">
+        <img src="12.jpg" width="300" height="200">
+        <img src="13.jpg" width="300" height="200">
+        <img src="14.jpg" width="300" height="200">
+      </div>
+    </div>
+
+    <button onclick="moveRight()">→</button>
+  </div>
+
+  <script src="slider.js"></script>
+
+</body>
+</html>

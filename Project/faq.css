@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #10e7bc;
+  padding: 2px;
+  text-align: center;
+}
+
+h2 {
+  color: oklch(42.632% 0.27149 270.781);
+}
+
+ul {
+  list-style-type: none;
+  padding: 0%;
+  max-width: 600px;
+  margin: 25px auto;
+  text-align: left;
+}
+
+li {
+  background-color: #e6921535;
+  margin-bottom: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.faq-question {
+  font-weight: bold;
+  cursor: pointer;
+  color: #4b16e9;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  color: #555;
+  display: none;
+}

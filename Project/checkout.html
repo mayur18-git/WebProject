@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout | Flovita</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Checkout</h1>
+
+  <form id="checkout-form">
+    <h2>Shipping Information</h2>
+    <input type="text" placeholder="Full Name" required />
+    <input type="text" placeholder="Address" required />
+    <input type="text" placeholder="City" required />
+    <input type="text" placeholder="ZIP Code" required />
+    <input type="tel" placeholder="Phone Number" required />
+
+    <h2>Payment Details</h2>
+    <input type="text" placeholder="Card Number" required />
+    <input type="text" placeholder="Cardholder Name" required />
+    <input type="month" placeholder="Expiry Date" required />
+    <input type="text" placeholder="CVV" required />
+
+    <h2>Order Summary</h2>
+    <p style="margin-bottom: 20px;">Total: ₹5,643</p>
+
+    <button type="submit">Place Order</button>
+  </form>
+
+  <section class="recommend-section">
+    <h2>You Might Also Like</h2>
+    <div class="recommend-grid">
+      <div class="product-card">
+        <img src="26.jpg" alt="Flovita Cap">
+        <h3>Flovita Cap</h3>
+        <p>₹499</p>
+      </div>
+
+      <div class="product-card">
+        <img src="27.jpg" alt="Street Socks">
+        <h3>Street Socks (2-Pack)</h3>
+        <p>₹299</p>
+      </div>
+
+      <div class="product-card">
+        <img src="28.jpg" alt="Utility Crossbody">
+        <h3>Utility Crossbody</h3>
+        <p>₹1,199</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Flovita Clothing Co. All rights reserved.
+  </footer>
+
+</body>
+</html>

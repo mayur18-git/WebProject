@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart | Flovita</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>Your Shopping Cart</h1>
+    <p>Style stacked. Let's check what you've added.</p>
+  </header>
+
+  <main>
+    <section class="cart-section">
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Name</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="14.jpg" alt="Hoodie" /></td>
+            <td>Oversized Hoodie</td>
+            <td><input type="number" value="1" min="1" /></td>
+            <td>₹1,599</td>
+            <td><button class="remove-btn">✖</button></td>
+          </tr>
+          <tr>
+            <td><img src="18.jpg" alt="Cargo Pants" /></td>
+            <td>Oversized shirts</td>
+            <td><input type="number" value="2" min="1" /></td>
+            <td>₹3,598</td>
+            <td><button class="remove-btn">✖</button></td>
+            <h3>Total: <span id="cart-total-amount">₹0</span></h3>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cart-total">
+        <h3>Total: ₹5,197</h3>
+        <div class="cart-actions">
+          <a href="products.html" class="btn-outline">Continue Shopping</a>
+          <a href="checkout.html" class="btn-primary">Checkout</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Flovita Clothing Co. All rights reserved.</p>
+  </footer>
+</body>
+</html>

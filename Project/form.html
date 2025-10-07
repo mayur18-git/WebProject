@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Form</title>
+</head>
+<body>
+      <div id="error" class="error-box"></div>
+
+  <h2>User Form</h2>
+
+
+  <form id="userForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name"><br>
+    <label for="city">City Name:</label>
+    <input type="text" id="city"><br><br>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob"><br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age"><br>
+
+    <label for="hobby1">Hobby 1:</label>
+    <input type="text" id="hobby1"><br>
+
+    <label for="hobby2">Hobby 2:</label>
+    <input type="text" id="hobby2"><br>
+
+    <label for="gender">Gender:</label>
+    <select id="gender">
+      <option value="">Select</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+      <option value="Not to say">Not to Say</option>
+    </select><br><br>
+
+    <button type="button" onclick="validateForm()">Submit</button>
+  </form>
+
+  <div id="output"></div>
+
+
+  <script src="form.js"></script>
+</body>
+</html>

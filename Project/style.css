@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans&display=swap');
+
+:root {
+  --primary-color: #000;
+  --text-color: #111;
+  --text-muted: #666;
+  --border-color: #ddd;
+  --bg-color: #fff;
+  --font-heading: 'Playfair Display', serif;
+  --font-main: 'Open Sans', sans-serif;
+  --accent: #111;
+  --light-bg: #f9f9f9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+header, .page-header {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fceae8;
+  border-bottom: 1px solid var(--border-color);
+}
+
+header h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+nav {
+  background-color: #fff5f1;
+  border-bottom: 1px solid var(--border-color);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 1rem 0;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--text-muted);
+}
+
+.product-grid {
+  background-color: #f9f9f9;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.product-card h2 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  margin: 15px 10px 5px;
+  color: var(--text-color);
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0 10px 20px;
+}
+
+.cart-section {
+  padding: 60px 20px;
+  background-color: #fffafa;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+.cart-table th, .cart-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cart-table th {
+  font-weight: bold;
+  font-family: var(--font-heading);
+}
+
+.cart-table img {
+  width: 80px;
+}
+
+.cart-table input[type="number"] {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.btn-outline, .btn-primary {
+  padding: 12px 24px;
+  border-radius: 0;
+  font-size: 0.9rem;
+  font-family: var(--font-main);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-outline {
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--text-color);
+  color: #fff;
+}
+
+.btn-primary {
+  background-color: var(--text-color);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #444;
+}
+
+.login-container {
+  max-width: 420px;
+  padding: 40px 30px;
+  background-color: #fef6f9;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  margin: 40px auto;
+}
+
+.login-box h2 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="tel"],
+input[type="month"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+input:focus {
+  border-color: #111;
+  outline: none;
+}
+
+.login-button, button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #111;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.login-button:hover, button[type="submit"]:hover {
+  background-color: #333;
+}
+
+.faq-section {
+  background-color: #1f1f1f;
+  color: #fff;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.faq-section h1 {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  color: #ff3e3e;
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 15px;
+}
+
+.faq-item h3 {
+  font-size: 1.2rem;
+  color: #fff;
+  cursor: pointer;
+  position: relative;
+}
+
+.faq-item h3::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  color: #ff3e3e;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.open h3::after {
+  content: '-';
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  display: none;
+  padding-top: 10px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+form#checkout-form {
+  background-color: #fff;
+  max-width: 800px;
+  margin: 0 auto 60px;
+  padding: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.recommend-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #fdf1f4;
+}
+
+.recommend-section h2 {
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: var(--accent);
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  color: #999;
+  background-color: #fff0f0;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border-color);
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .product-card img {
+    height: 250px;
+  }
+
+  nav ul li {
+    margin: 0 0.5rem;
+  }
+
+  .faq-section h1 {
+    font-size: 2rem;
+  }
+
+  .faq-item h3 {
+    font-size: 1rem;
+  }
+}
